@@ -6,6 +6,7 @@ import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { authorMetadata } from "@/config/author";
 import { BUSINESS } from "@/config/business";
 import { localBusinessJsonLd, organizationJsonLd, SITE_URL, websiteJsonLd } from "@/lib/seo";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
@@ -37,6 +38,8 @@ export const metadata: Metadata = {
   description:
     "Wedding, mehndi, birthday, family and corporate catering in Karachi. Biryani, pulao, qorma, karahi, kababs and desserts. Request a quote from Alam Pakwan House.",
   applicationName: BUSINESS.name,
+  ...authorMetadata(),
+  publisher: BUSINESS.name,
   keywords: ["catering services in Karachi", "wedding catering Karachi", "event catering Karachi", "Pakistani food catering Karachi", "catering packages Karachi", "biryani deg Karachi"],
   alternates: { canonical: "/" },
   openGraph: { type: "website", siteName: BUSINESS.name, locale: "en_PK", url: "/" },

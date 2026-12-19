@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { authorPersonJsonLd } from "@/config/author";
 import { BUSINESS } from "@/config/business";
 import { FAQS } from "@/data/faqs";
 import type { Dish, Service, CateringPackage } from "@/data/types";
@@ -99,6 +100,7 @@ export function websiteJsonLd(): JsonLd {
     name: BUSINESS.name,
     url: SITE_URL,
     publisher: { "@id": `${SITE_URL}/#organization` },
+    creator: authorPersonJsonLd(),
     potentialAction: {
       "@type": "SearchAction",
       target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/menu?q={search_term_string}` },

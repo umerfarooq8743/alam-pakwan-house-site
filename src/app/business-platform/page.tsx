@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Building2, Check, X } from "lucide-react";
+import { AuthorSpotlight } from "@/components/layout/AuthorCredit";
 import { Mockup } from "@/components/mockups/registry";
 import { ModuleIcon } from "@/components/platform/ModuleIcon";
 import { DemoNotice } from "@/components/ui/DemoBadge";
@@ -179,6 +180,8 @@ export default function BusinessPlatformPage() {
           </div>
         </div>
       </section>
+
+      <AuthorSpotlight />
     </>
   );
 }

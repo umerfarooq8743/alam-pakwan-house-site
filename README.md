@@ -210,3 +210,13 @@ npx playwright install chromium   # first run only
 - Genuine testimonials, with permission.
 - Real prices, only if the owner wants them public (the default is on quotation).
 - The production domain (`NEXT_PUBLIC_SITE_URL`).
+
+## Author
+
+Designed and engineered by **Umer Farooq**, full-stack software engineer.
+
+- Portfolio: <https://dev-umerfarooq.vercel.app>
+- GitHub: [@umerfarooq8743](https://github.com/umerfarooq8743)
+- LinkedIn: [umerfarooq-dev](https://www.linkedin.com/in/umerfarooq-dev)
+
+The credit comes from one source, `src/config/author.ts`, and is rendered into the footer, the business platform page, page metadata (`author`, `creator`), JSON-LD (`Person`) and `/humans.txt`. Change it there and every mention follows.

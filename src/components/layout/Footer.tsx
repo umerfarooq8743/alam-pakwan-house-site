@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { LogoMark } from "@/components/brand/Logo";
+import { AuthorCredit } from "@/components/layout/AuthorCredit";
 import { FacebookIcon, InstagramIcon, WhatsAppIcon, YouTubeIcon } from "@/components/icons/WhatsAppIcon";
 import { BUSINESS, mailHref, telHref } from "@/config/business";
 import { FOOTER_NAV } from "@/data/navigation";
@@ -85,9 +86,12 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col-reverse items-start justify-between gap-6 border-t border-ivory-50/10 pt-8 text-xs text-ivory-200/60 md:flex-row md:items-center">
-          <div className="space-y-1">
-            <p>© {BUSINESS.name}. All rights reserved.</p>
-            <p>Food photographs are licensed representative images (Unsplash) and are not photos of our own events.</p>
+          <div className="space-y-3">
+            <div className="space-y-1">
+              <p>© {BUSINESS.name}. All rights reserved.</p>
+              <p>Food photographs are licensed representative images (Unsplash) and are not photos of our own events.</p>
+            </div>
+            <AuthorCredit />
           </div>
           <ul className="flex gap-2">
             {social.map(({ href, label, Icon }) => (
