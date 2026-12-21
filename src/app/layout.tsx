@@ -10,6 +10,7 @@ import { authorMetadata } from "@/config/author";
 import { BUSINESS } from "@/config/business";
 import { localBusinessJsonLd, organizationJsonLd, SITE_URL, websiteJsonLd } from "@/lib/seo";
 import { THEME_INIT_SCRIPT } from "@/lib/theme";
+import { ShowcaseNotice } from "@/components/layout/ShowcaseNotice";
 
 /* Self-hosted variable fonts from the original project (Fontsource). */
 const fraunces = localFont({
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ArchClipDef />
         <Header />
         <main id="main" className="flex-1">
+          <ShowcaseNotice />
           {children}
         </main>
         <Footer />

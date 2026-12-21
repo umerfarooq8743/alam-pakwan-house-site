@@ -30,11 +30,13 @@ beforeEach(() => {
 });
 
 describe("Header & navigation", () => {
-  it("renders main links, platform menu, theme toggle and quote CTA", async () => {
+  it("renders main links, platform menu, theme toggle and the showcase CTA", async () => {
     render(<Header />);
     const main = screen.getByRole("navigation", { name: "Main" });
     for (const label of ["Menu", "Services", "Packages", "Gallery", "About"]) expect(within(main).getByRole("link", { name: label })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /request a quote/i })).toHaveAttribute("href", "/contact");
+    const cta = screen.getByRole("link", { name: /get a site like this/i });
+    expect(cta).toHaveAttribute("href", "https://dev-umerfarooq.vercel.app/#contact");
+    expect(cta).toHaveAttribute("target", "_blank");
     const btn = screen.getByRole("button", { name: /business platform/i });
     expect(btn).toHaveAttribute("aria-expanded", "false");
     await userEvent.click(btn);

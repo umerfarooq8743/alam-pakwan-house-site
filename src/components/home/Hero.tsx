@@ -1,10 +1,11 @@
 import type React from "react";
 import Link from "next/link";
-import { ArrowRight, MapPin, UtensilsCrossed } from "lucide-react";
+import { ArrowRight, Eye, MapPin, UtensilsCrossed } from "lucide-react";
 import { Photo } from "@/components/ui/Photo";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 import { BUSINESS } from "@/config/business";
 import { waHref, waMessages } from "@/lib/whatsapp";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 /** Server-rendered hero. Entrance animations are CSS-only and never hide the LCP text or image. */
 export function Hero() {
@@ -46,13 +47,22 @@ export function Hero() {
             <Link href="/menu" className="btn btn-primary btn-lg group">
               Explore the menu <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
             </Link>
-            <Link href="/contact" className="btn btn-outline btn-lg">
-              Request catering
+            <Link href="/business-platform" className="btn btn-outline btn-lg">
+              Explore the platform
             </Link>
             <a href={waHref(waMessages.general())} target="_blank" rel="noopener noreferrer" className="btn btn-lg text-whatsapp-dark hover:bg-whatsapp/10 dark:text-[#5fd08f]">
               <WhatsAppIcon className="h-5 w-5" /> WhatsApp
             </a>
           </div>
+
+          <p className="hero-fade mt-4 text-xs leading-relaxed text-fg-subtle" style={{ "--d": "320ms" } as React.CSSProperties}>
+            <Eye className="mr-1.5 inline h-3.5 w-3.5 -translate-y-px" aria-hidden="true" />
+            {showcaseNotice.hero}{" "}
+            <a href={showcaseNotice.cta.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-heading underline-offset-4 hover:underline">
+              {showcaseNotice.cta.label}
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          </p>
 
           <dl className="hero-fade mt-12 grid max-w-lg grid-cols-2 gap-6 border-t border-border pt-6 text-sm" style={{ "--d": "450ms" } as React.CSSProperties}>
             <div>

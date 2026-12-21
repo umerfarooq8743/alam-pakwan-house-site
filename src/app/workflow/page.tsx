@@ -5,6 +5,7 @@ import { PageHero } from "@/components/ui/Section";
 import { WORKFLOWS } from "@/data/workflows";
 import { pageMetadata } from "@/lib/seo";
 import { cn } from "@/lib/utils";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 export const metadata = pageMetadata({
   title: "Workflows & Customer Journey",
@@ -61,9 +62,10 @@ export default function WorkflowPage() {
             <Link href="/platform-showcase" className="btn btn-primary">
               Screen showcase <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
-            <Link href="/contact" className="btn btn-outline">
-              Start an inquiry
-            </Link>
+            <a href={showcaseNotice.cta.href} target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+              Get a platform like this
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
           </div>
         </div>
       </section>

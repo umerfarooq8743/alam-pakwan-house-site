@@ -5,6 +5,8 @@ A premium, standalone website for **Alam Pakwan House**, a Pakistani catering ki
 1. **For catering customers:** discover the menu, event services and packages, then send an inquiry on WhatsApp.
 2. **For stakeholders:** see the business management platform the kitchen runs on (22 modules), through interactive React screens filled with clearly labelled **demonstration data**.
 
+> **This whole site is a showcase.** It exists to give visitors a clear idea of the catering website and the business platform behind it: every page, menu and platform screen is open to explore, and no sign-up or login is ever asked for. A notice bar on every page says so, and “Get a site like this” goes to the author's contact. The wording lives in `src/data/showcase-notice.ts`.
+
 There is **no backend, database, API key or secret**. All content lives in typed files in `src/data/`, and inquiries go to WhatsApp via the official `wa.me` link. It deploys to Vercel as-is.
 
 > This site is **not connected** to the original business application in `E:\alam-pakwan-house`. Business details, menu, services, packages, FAQs, brand tokens, logo and photos were copied from that project. Nothing was invented (see [Content rules](#content-rules)).
