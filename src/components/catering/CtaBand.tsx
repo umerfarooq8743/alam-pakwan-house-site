@@ -5,6 +5,7 @@ import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 import { Reveal } from "@/components/ui/Reveal";
 import { BUSINESS, telHref } from "@/config/business";
 import { waHref, waMessages } from "@/lib/whatsapp";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 export function CtaBand({
   title = "Let’s plan the menu for your celebration",
@@ -37,7 +38,14 @@ export function CtaBand({
                 <Phone className="h-4 w-4" aria-hidden="true" /> {BUSINESS.phone}
               </a>
             </div>
-            <p className="relative mt-6 text-xs text-ivory-200/60">An inquiry is not a booking. Your event is confirmed only once we agree the details together.</p>
+            <p className="relative mt-6 text-xs text-ivory-200/60">
+              This website is a showcase.{" "}
+              <a href={showcaseNotice.cta.href} target="_blank" rel="noopener noreferrer" className="font-semibold text-ivory-50 underline underline-offset-4">
+                {showcaseNotice.cta.label}
+                <span className="sr-only">(opens in a new tab)</span>
+              </a>
+            </p>
+            <p className="relative mt-2 text-xs text-ivory-200/60">An inquiry is not a booking. Your event is confirmed only once we agree the details together.</p>
           </div>
         </Reveal>
       </div>

@@ -9,6 +9,7 @@ import { MAIN_NAV, PLATFORM_NAV } from "@/data/navigation";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "./ThemeToggle";
 import { MobileMenu } from "./MobileMenu";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 export function Header() {
   const pathname = usePathname();
@@ -125,9 +126,10 @@ export function Header() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <Link href="/contact" className="btn btn-primary btn-sm hidden sm:inline-flex">
-            Request a quote
-          </Link>
+          <a href={showcaseNotice.cta.href} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm hidden sm:inline-flex">
+            {showcaseNotice.cta.label}
+            <span className="sr-only">(opens in a new tab)</span>
+          </a>
           <MobileMenu />
         </div>
       </div>

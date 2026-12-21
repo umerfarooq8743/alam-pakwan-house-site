@@ -1,11 +1,19 @@
 import { BUSINESS } from "@/config/business";
 import type { Faq } from "./types";
+import { showcaseNotice } from "./showcase-notice";
 
 /**
  * FAQs. "source" entries are the original project's published FAQs.
  * "docs" entries restate facts from its README/DOCUMENTATION (nothing new is claimed).
  */
 export const FAQS: Faq[] = [
+  {
+    id: "faq-showcase",
+    topic: "Business platform",
+    origin: "docs",
+    question: "Is this website a showcase? Do I need to log in?",
+    answer: `No login is needed. ${showcaseNotice.body}`,
+  },
   {
     id: "faq-booking",
     topic: "Ordering",

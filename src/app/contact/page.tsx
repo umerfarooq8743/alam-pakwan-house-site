@@ -6,6 +6,7 @@ import { PageHero } from "@/components/ui/Section";
 import { BUSINESS, mailHref, telHref } from "@/config/business";
 import { pageMetadata } from "@/lib/seo";
 import { waHref, waMessages } from "@/lib/whatsapp";
+import { showcaseNotice } from "@/data/showcase-notice";
 
 export const metadata = pageMetadata({
   title: "Contact & Request a Catering Quote",
@@ -36,6 +37,20 @@ export default function ContactPage() {
         intro="Share your date, guest count and location, and we’ll get back to you to plan the menu, quantities and a quotation."
         crumbs={[{ name: "Contact", path: "/contact" }]}
       />
+      <section aria-label="About this website" className="pb-8">
+        <div className="container-page">
+          <div className="flex flex-col gap-3 rounded-2xl border border-border bg-surface p-5 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-sm leading-relaxed text-fg-muted">
+              <strong className="font-semibold text-heading">This website is a showcase.</strong> Want a catering website and business platform like
+              this for your own business?
+            </p>
+            <a href={showcaseNotice.cta.href} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm shrink-0">
+              {showcaseNotice.cta.label}
+              <span className="sr-only">(opens in a new tab)</span>
+            </a>
+          </div>
+        </div>
+      </section>
       <section className="pb-20 sm:pb-28">
         <div className="container-page grid gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:gap-14">
           <div className="min-w-0 rounded-[2rem] border border-border bg-surface p-5 shadow-card sm:p-10">

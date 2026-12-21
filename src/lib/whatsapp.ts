@@ -53,5 +53,4 @@ export const waMessages = {
   package: (pkg: string) => `Assalam o Alaikum! I'd like to know more about the ${pkg} package from Alam Pakwan House. ${SIGN_OFF}`,
   service: (service: string) => `Assalam o Alaikum! I'm planning an event and would like to ask about your ${service} service. ${SIGN_OFF}`,
   quote: () => "Assalam o Alaikum! I'd like a catering quotation for my event. Event date: ___, guests: ___, location: ___.",
-  platform: () => "Assalam o Alaikum! I saw the Alam Pakwan House business platform showcase and would like to know more.",
 };
